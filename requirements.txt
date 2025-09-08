@@ -1,0 +1,9 @@
+streamlit
+pandas
+requests
+SQLAlchemy>=2.0
+python-dotenv
+plotly
+# Optional drivers if you switch DBs:
+# psycopg2-binary   # PostgreSQL
+# pymysql           # MySQL
